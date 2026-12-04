@@ -1,0 +1,13 @@
+# Build output and large binaries (the installer is published as a GitHub Release instead)
+dist/
+setup/
+
+# Personal voice recordings
+training/colab/eval_package.zip
+*.wav
+
+# Editor / OS clutter
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini

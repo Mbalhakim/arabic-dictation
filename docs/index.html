@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الكتابة بالصوت — إملاء عربي بدون إنترنت</title>
+<meta name="description" content="برنامج مجاني لويندوز: تكلّم بالعربية وتُكتب كلماتك في Word. يعمل بدون إنترنت.">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+  :root {
+    --green: #28a046;
+    --green-dark: #1a7a35;
+    --ink: #1d2b22;
+    --muted: #5b6b61;
+    --line: #dfe7e1;
+    --bg: #f5f8f6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.8;
+    font-size: 18px;
+  }
+  header {
+    background: linear-gradient(160deg, var(--green), var(--green-dark));
+    color: #fff;
+    text-align: center;
+    padding: 56px 20px 64px;
+  }
+  header img { width: 104px; height: 104px; }
+  h1 { font-size: 2.4rem; margin: 12px 0 4px; }
+  .tagline { font-size: 1.25rem; margin: 0 auto; max-width: 560px; opacity: .95; }
+  .download {
+    display: inline-block;
+    margin-top: 28px;
+    background: #fff;
+    color: var(--green-dark);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 16px 44px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .18);
+  }
+  .download:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(0, 0, 0, .24); }
+  .download:focus-visible { outline: 4px solid #ffe066; outline-offset: 3px; }
+  .meta { margin-top: 12px; font-size: .95rem; opacity: .9; }
+  main { max-width: 860px; margin: 0 auto; padding: 8px 20px 48px; }
+  section {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-top: 24px;
+  }
+  h2 { margin: 0 0 12px; font-size: 1.45rem; color: var(--green-dark); }
+  ol, ul { margin: 0; padding-inline-start: 1.4em; }
+  li { margin: 6px 0; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .feature { background: var(--bg); border-radius: 12px; padding: 14px 18px; }
+  .feature b { display: block; font-size: 1.1rem; }
+  .feature span { color: var(--muted); font-size: 1rem; }
+  .shot { text-align: center; margin-top: 18px; }
+  .shot img { max-width: 100%; border-radius: 8px; box-shadow: 0 4px 18px rgba(0, 0, 0, .15); }
+  .note { background: #fff8e1; border-color: #f2dc9b; }
+  .note h2 { color: #8a6100; }
+  kbd {
+    font-family: inherit;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-bottom-width: 2px;
+    border-radius: 6px;
+    padding: 0 8px;
+  }
+  .en { direction: ltr; text-align: left; color: var(--muted); font-size: .95rem; }
+  footer { text-align: center; color: var(--muted); font-size: .95rem; padding: 0 20px 40px; }
+  footer a { color: var(--green-dark); }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="icon.png" alt="">
+  <h1>الكتابة بالصوت</h1>
+  <p class="tagline">تكلّم بالعربية، وتُكتب كلماتك في Word تلقائياً. بدون إنترنت.</p>
+  <a class="download" href="https://github.com/Mbalhakim/arabic-dictation/releases/latest/download/ArabicDictation-Setup.exe">⬇ تنزيل البرنامج</a>
+  <div class="meta">لويندوز 10 و 11 (64-بت) · حوالي 100 ميغابايت · مجاني</div>
+</header>
+
+<main>
+
+  <section>
+    <h2>طريقة التثبيت</h2>
+    <ol>
+      <li>اضغط زر <b>تنزيل البرنامج</b> في الأعلى.</li>
+      <li>افتح الملف <b>ArabicDictation-Setup.exe</b> بعد انتهاء التنزيل.</li>
+      <li>اضغط <b>التالي</b> ثم <b>تثبيت</b> ثم <b>إنهاء</b>. ستجد أيقونة «الكتابة بالصوت» على سطح المكتب.</li>
+    </ol>
+    <div class="shot"><img src="installer.png" alt="صورة نافذة التثبيت" width="612" height="471" loading="lazy"></div>
+  </section>
+
+  <section class="note">
+    <h2>إذا ظهرت رسالة «Windows protected your PC»</h2>
+    <p>هذا طبيعي للبرامج الجديدة. اضغط <b>More info</b> (مزيد من المعلومات) ثم <b>Run anyway</b> (التشغيل على أي حال).</p>
+  </section>
+
+  <section>
+    <h2>طريقة الاستخدام</h2>
+    <ol>
+      <li>افتح البرنامج وانتظر حتى يصبح الزر الكبير <b>أخضر</b>.</li>
+      <li>افتح Word وضع المؤشر حيث تريد الكتابة.</li>
+      <li>اضغط الزر الأخضر أو مفتاح <kbd>F9</kbd>، وتكلّم. توقف لحظة بعد كل جملة لتُكتب.</li>
+      <li>اضغط الزر الأحمر أو <kbd>F9</kbd> مرة أخرى للتوقف.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>المزايا</h2>
+    <div class="features">
+      <div class="feature"><b>بدون إنترنت</b><span>كل شيء يعمل على جهازك، وصوتك لا يُرسل لأي مكان.</span></div>
+      <div class="feature"><b>سريع</b><span>الجملة تُكتب خلال لحظات بعد أن تتوقف عن الكلام.</span></div>
+      <div class="feature"><b>بسيط</b><span>زر واحد كبير للبدء والتوقف.</span></div>
+      <div class="feature"><b>قائمة تصحيح</b><span>علّم البرنامج كلماتك الخاصة: خطأ ← صواب.</span></div>
+    </div>
+  </section>
+
+  <section class="en">
+    <h2>English</h2>
+    <p>Offline Arabic dictation for Windows 10/11 (64-bit). Speak Arabic and each sentence is typed into Word
+      (or any program) at the cursor. Speech recognition runs locally with NVIDIA's Arabic FastConformer model via
+      sherpa-onnx. No internet, no Python, no account. Download the installer above and click
+      Next → Install → Finish.</p>
+  </section>
+
+</main>
+
+<footer>
+  <a href="https://github.com/Mbalhakim/arabic-dictation">الشيفرة المصدرية على GitHub</a>
+  · <a href="https://github.com/Mbalhakim/arabic-dictation/releases">كل الإصدارات</a>
+</footer>
+
+</body>
+</html>
+

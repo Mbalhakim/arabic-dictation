@@ -1,0 +1,40 @@
+# Arabic Dictation settings / إعدادات
+# Lines starting with # are ignored. The microphone can also be chosen with the
+# "الميكروفون" button at the top of the window; that button saves it here.
+
+# Key that starts/stops listening (F9, F8, F10, Pause, ...)
+hotkey=F9
+
+# Microphone name. Empty = Windows default microphone.
+mic=
+
+# CPU threads for the speech engine (0 = automatic, up to 4)
+threads=0
+
+# Live text while you speak:
+#   off    = each sentence is typed once, after a short pause (default, most accurate)
+#   word   = type into Word while speaking, corrected as it hears more
+#   window = show live text only in the small window
+live=off
+
+# Only when live is not off: how often the live text updates (milliseconds).
+live_interval_ms=700
+
+# How text gets into Word: type (Unicode keystrokes, needed for live text) or paste (clipboard)
+type_method=type
+
+# Remove Arabic diacritics (tashkeel) from the output (1 = yes)
+strip_tashkeel=1
+
+# How long a pause (milliseconds) ends a sentence and sends it to be typed.
+# Lower = text appears sooner. Raise (e.g. 900) if sentences get cut in the middle.
+silence_ms=600
+
+# Microphone sensitivity: raise (e.g. 500) if noise triggers typing, lower (e.g. 150) if quiet speech is missed
+min_threshold=250
+
+# Put the previous clipboard text back after typing (1 = yes, 0 = no)
+restore_clipboard=1
+
+# Testing: keep each session's recording and text in temp\recordings (1 = yes). Uses ~2 MB per minute.
+save_audio=0
