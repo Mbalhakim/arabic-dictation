@@ -35,6 +35,3 @@ min_threshold=250
 
 # Put the previous clipboard text back after typing (1 = yes, 0 = no)
 restore_clipboard=1
-
-# Testing: keep each session's recording and text in temp\recordings (1 = yes). Uses ~2 MB per minute.
-save_audio=0
